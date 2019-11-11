@@ -1,1 +1,1 @@
-Welcome to the Github_AlvaroArriazu_2B wiki!
+Welcome to the list of the best League of Legends champions!
